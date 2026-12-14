@@ -51,6 +51,6 @@ B 型偏移最低位固定为零；本实现无压缩指令，实际采用的下
 - [自动检查与测试程序](../cpu_minimal/cpu_minimal_tb.v)
 - [复用 ALU](../uart_tx_demo/alu.v)
 
-已有九组 CPU 仿真场景通过的记录，具体复现见 [README](../../README.md#运行-cpu-仿真)。没有数据 RAM、MMIO、C 运行环境、标准异常、中断或 RTOS，也没有本 CPU 的 Quartus 资源及时序证据。图和文档不是新增硬件能力的证明。
+已有九组 CPU 仿真场景通过的记录，具体复现见 [README](../../README.md#运行-cpu-仿真)。当前尚未实现数据 RAM、MMIO、C 运行环境、标准异常、中断或 RTOS，也尚未在 Quartus 中对该 CPU 进行综合与时序分析。
 
 后续首先围绕 CPU 访问 UART 设计数据访存接口及指令，已验证的独立串口模块可复用，但不能未经集成就视为 CPU 已输出字符。
